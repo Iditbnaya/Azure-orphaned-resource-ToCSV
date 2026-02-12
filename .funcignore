@@ -1,0 +1,12 @@
+.git*
+.vscode
+__pycache__
+local.settings.json
+test
+.env
+*.pyc
+orphaned_resources*.csv
+image.png
+.github
+.venv
+README.md
