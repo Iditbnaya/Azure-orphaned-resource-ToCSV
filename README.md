@@ -146,3 +146,11 @@ The file is overwritten each day with the latest scan results.
 - Cost lookups run concurrently (10 parallel) with retry and exponential backoff.
 - Resource Graph queries use pagination for large result sets (>1000 resources).
 - If you have many subscriptions and the scan exceeds 10 minutes, consider using a Premium plan (30-minute timeout).
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for development setup, coding standards, and how to add new resource types.
+
+## License
+
+This project is licensed under the MIT License. See [LICENSE.md](LICENSE.md) for details.
