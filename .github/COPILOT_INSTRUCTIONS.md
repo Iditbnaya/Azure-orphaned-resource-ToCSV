@@ -9,10 +9,9 @@ Azure Function (Python v2) that scans all Azure subscriptions for orphaned resou
 ### Project Structure
 
 ```
-src/
-  function_app.py        # Timer trigger entry point
-  orphaned_scanner.py    # Core scanning logic (Resource Graph + Cost Management)
-  blob_writer.py         # Blob upload helper via Managed Identity
+function_app.py        # Timer trigger entry point
+orphaned_scanner.py    # Core scanning logic (Resource Graph + Cost Management)
+blob_writer.py         # Blob upload helper via Managed Identity
 requirements.txt
 host.json
 ```
@@ -23,13 +22,13 @@ Always run these checks before committing any code changes:
 
 ```bash
 # Format code
-black src/
+black .
 
 # Lint code
-ruff check src/
+ruff check .
 
 # Type checking
-mypy src/ --ignore-missing-imports
+mypy . --ignore-missing-imports
 ```
 
 All checks must pass before pushing. These same checks run in CI on pull requests.

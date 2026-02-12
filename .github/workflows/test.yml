@@ -27,10 +27,10 @@ jobs:
         pip install black ruff mypy
 
     - name: Black
-      run: black --check src/
+      run: black --check .
 
     - name: Ruff
-      run: ruff check src/
+      run: ruff check .
 
     - name: MyPy
-      run: mypy src/ --ignore-missing-imports
+      run: mypy . --ignore-missing-imports
